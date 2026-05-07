@@ -1,0 +1,21 @@
+
+{
+
+  "dataset": "nq",
+
+  "num_examples": 20,
+
+  "retriever": "bm25",
+
+  "generator": "llama",
+
+  "top_k": 5,
+
+  "tau": 0.5,
+
+  "prompt_style": "plain",
+
+  "output_path": "results/debug_bm25_llama.jsonl"
+
+}
+

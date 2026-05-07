@@ -43,3 +43,5 @@ logs/
 .env
 secrets.py
 config_secret.py
+old_results/
+false/
