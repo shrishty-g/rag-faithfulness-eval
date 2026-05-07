@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+rag_env/
+venv/
+env/
+
+# Data & corpus (too large)
+data/
+
+# BM25 cache (large pickle files)
+cache/
+
+# Results (generated outputs)
+results/
+
+# Logs
+logs/
+
+# HuggingFace cache
+.cache/
+*.hf_token
+*.token
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# Secrets / tokens -- IMPORTANT
+*.env
+.env
+secrets.py
+config_secret.py
